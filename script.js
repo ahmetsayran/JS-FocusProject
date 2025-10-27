@@ -9,3 +9,38 @@ countButton.addEventListener("click", function() {
     }
 });
 
+const birdPlay = document.getElementById("birdPlay");
+const birdIcon = document.getElementById("birdIcon");
+birdIcon.addEventListener("click", function(){
+    if(birdPlay.paused){
+        birdPlay.play()
+        birdIcon.className = "fa-solid fa-music"
+    } else{
+        birdPlay.pause()
+        birdIcon.className = "fa-solid fa-dove"
+    }
+})
+
+const guitarPlay = document.getElementById("guitarPlay");
+const guitarIcon = document.getElementById("guitarIcon");
+guitarIcon.addEventListener("click", function(){
+    if(guitarPlay.paused){
+        guitarPlay.play()
+        guitarIcon.className = "fa-solid fa-music"
+    } else{
+        guitarPlay.pause()
+        guitarIcon.className = "fa-solid fa-guitar"
+    }
+})
+
+const codingPlay = document.getElementById("codingPlay");
+const codingIcon = document.getElementById("codingIcon");
+codingIcon.addEventListener("click", function(){
+    if(codingPlay.paused){
+        codingPlay.play()
+        codingIcon.className = "fa-solid fa-music"
+    } else{
+        codingPlay.pause()
+        codingIcon.className = "fa-solid fa-code"
+    }
+})
