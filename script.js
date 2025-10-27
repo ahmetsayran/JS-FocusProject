@@ -44,3 +44,10 @@ codingIcon.addEventListener("click", function(){
         codingIcon.className = "fa-solid fa-code"
     }
 })
+
+const volumeInput = document.getElementById("volume-input");
+volumeInput.addEventListener("input", function(){
+    birdPlay.volume = volumeInput.value / 100
+    guitarPlay.volume = volumeInput.value / 100
+    codingPlay.volume = volumeInput.value / 100
+})

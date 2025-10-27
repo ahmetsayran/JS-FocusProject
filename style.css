@@ -1,0 +1,60 @@
+body{
+    background-image: url('./assets/bg-focus.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: white;
+}
+
+section{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    text-align: center;
+}
+
+.focus-section{
+    margin-top: 80px;
+    font-size: 25px;
+}
+
+.focus-section h1 {
+    font-size: 60px;
+}
+
+.focus-section span {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.focus-section button {
+    background-color: transparent;
+    color: white;
+    border: 4px solid white;
+    border-radius: 10px;
+    padding: 15px 25px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-size: 20px;
+    transition: all 0.3s ease;
+}
+
+.focus-section button:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.focus-section input{
+    margin: 20px;
+}
+
+audio{
+    display: none;
+}
+
+.icons{
+    margin-top: 80px;
+    display: flex;
+    justify-content: center;
+    font-size: 40px;
+    gap: 50px;
+}

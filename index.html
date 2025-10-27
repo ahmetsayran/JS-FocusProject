@@ -5,32 +5,33 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Focus</title>
-    <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
         integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
         crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
     <section>
-        <div id="">
+        <div class="focus-section">
             <h1>FOCUS TEST</h1>
             <div>The phone distracted you <span id="distraction-count">0</span> times.</div>
-            <button id="button-count">Click</button>
-            <div id="icons">
+            <button id="button-count">Click Here</button>
+            <div class="icons">
                 <i id="birdIcon" class="fa-solid fa-dove"></i>
-                <audio id="birdPlay" controls muted>
+                <audio id="birdPlay" controls>
                     <source src="assets/birds.mp3" type="audio/mp3">
                 </audio>
                 <i id="guitarIcon" class="fa-solid fa-guitar"></i>
-                <audio id="guitarPlay" controls muted>
+                <audio id="guitarPlay" controls>
                     <source src="assets/guitar.mp3" type="audio/mp3">
                 </audio>
                 <i id="codingIcon" class="fa-solid fa-code"></i>
-                <audio id="codingPlay" controls muted>
+                <audio id="codingPlay" controls>
                     <source src="assets/coding.mp3" type="audio/mp3">
                 </audio>
             </div>
+            <input id="volume-input" type="range">
         </div>
     </section>
 
